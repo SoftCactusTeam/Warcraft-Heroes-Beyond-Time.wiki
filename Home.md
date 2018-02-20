@@ -2,8 +2,7 @@
 
 ![](https://github.com/SoftCactusTeam/Warcraft_Adventures/blob/master/Wiki%20data/logo.png)
 
-Short description of the game
-Screenshoot of the game
+We are working on Warcraft Adventure, a sort of mix beteween ARPG and Rogue-Like genres.
 
 ## Team members
 
