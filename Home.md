@@ -10,9 +10,11 @@ Warcraft Stories is a sort of mix beteween ARPG and Rogue-Like genres expected t
 
 ## **The team**
 
-Welcome! We are SoftCactus Team, an independent videogame studio formed by students. Hope you have a great time here!
+Welcome! We are SoftCactus Team, an independent video game studio formed by students. Hope you have a great time here!
 
-![logo](https://user-images.githubusercontent.com/25589509/36635637-07347326-19b9-11e8-8a1f-083b88fcfba4.png)
+![logooo](https://user-images.githubusercontent.com/25589509/36635675-b3c8a562-19b9-11e8-8a35-8c398fcf311e.png)
+
+This are our members:
 
 _Masó Garcia, Víctor's responsability and Github account_
 
@@ -50,8 +52,6 @@ _Morgado Expósito, Arnau's responsability and Github account_
 * [Github account](https://github.com/morgadoCV)
 
 ***
-
-![](https://github.com/SoftCactusTeam/Warcraft_Adventures/blob/master/Wiki%20data/logo.png)
 
 ## **Where to find us**
 
