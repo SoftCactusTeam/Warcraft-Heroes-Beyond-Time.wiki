@@ -14,7 +14,6 @@ Welcome! We are SoftCactus Team, an independent video game studio formed by stud
 
 ![logooo](https://user-images.githubusercontent.com/25589509/36635675-b3c8a562-19b9-11e8-8a35-8c398fcf311e.png)
 
-This are our members:
 
 _Masó Garcia, Víctor's responsability and Github account_
 
