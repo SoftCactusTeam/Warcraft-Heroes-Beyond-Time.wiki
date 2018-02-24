@@ -5,7 +5,7 @@
 In this adventure, you have to take the rol of an emblematic character of Azeroth. Together, the Alliance and the Horde, will fight against Gul'dan and his most powerful warriors: The Lich King and Illidan, to finally put and end to an era governed by the Fell. 
 <br></br>
 <br></br>
-Warcraft Stories is a sort of mix beteween ARPG and Rogue-Like genres expected to be released early this summer. We want Warcraft Stories's development to be community-driven, so we encourage you to test every new release and send as feedback to improve the current version of the game. Let's make the Warcraft game we everyone dreamed once, together.
+Warcraft Stories is a sort of mix beteween ARPG and Rogue-Like genres expected to be released early this summer. We want Warcraft Stories' development to be community-driven, so we encourage you to test every new release and send as feedback to improve the current version of the game. Let's make the Warcraft game we everyone dreamed once, together.
 <br></br>
 
 ## **Team members**
