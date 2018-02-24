@@ -8,7 +8,11 @@ In this adventure, you have to take the rol of an emblematic character of Azerot
 Warcraft Stories is a sort of mix beteween ARPG and Rogue-Like genres expected to be released early this summer. We want Warcraft Stories' development to be community-driven, so we encourage you to test every new release and send as feedback to improve the current version of the game. Let's make the Warcraft game we everyone dreamed once, together.
 <br></br>
 
-## **Team members**
+## **The team**
+
+Welcome! We are SoftCactus Team, an independent videogame studio formed by students. Hope you have a great time here!
+
+![logo](https://user-images.githubusercontent.com/25589509/36635637-07347326-19b9-11e8-8a1f-083b88fcfba4.png)
 
 _Masó Garcia, Víctor's responsability and Github account_
 
