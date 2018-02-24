@@ -4,7 +4,7 @@
 
 We are working on Warcraft Adventure, a sort of mix beteween ARPG and Rogue-Like genres.
 
-## Team members
+## **Team members**
 
 _Masó Garcia, Víctor's responsability and Github account_
 
@@ -41,7 +41,7 @@ _Morgado Expósito, Arnau's responsability and Github account_
 * QA
 * [Github account](https://github.com/morgadoCV)
 
-## *License*
+## **License**
 
 MIT License
 
