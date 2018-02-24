@@ -54,6 +54,12 @@ _Morgado Expósito, Arnau's responsability and Github account_
 
 ***
 
+## **Wiki Index*
+
+This is the index to navigate through our wiki. You can use the sidebar index too if it's more handy.
+
+*
+
 ## **Where to find us**
 
 Feel free to send us any feedback or inquiries.
