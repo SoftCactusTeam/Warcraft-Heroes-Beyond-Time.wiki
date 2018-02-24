@@ -49,6 +49,15 @@ _Morgado Expósito, Arnau's responsability and Github account_
 
 ![](https://github.com/SoftCactusTeam/Warcraft_Adventures/blob/master/Wiki%20data/logo.png)
 
+## **Where to find us**
+
+Feel free to send us any feedback or inquiries.
+
+![gmail](https://user-images.githubusercontent.com/25589509/36635463-54d89ed0-19b5-11e8-88a2-961aff826ba7.png) softcactusteam@gmail.com 
+
+<a href="https://www.youtube.com/channel/UCTguladN9y3OM1WT4KbRM5A">![yt](https://user-images.githubusercontent.com/25589509/36635329-1e69e716-19b3-11e8-953c-483f3b2ef103.png)]</a> <a href="https://twitter.com/SoftCactus_Team">![twitter](https://user-images.githubusercontent.com/25589509/36635403-6c754256-19b4-11e8-84d0-cc2d8477205c.png)]</a> <a href="https://www.instagram.com/softcactus_team/?hl=es">![insta](https://user-images.githubusercontent.com/25589509/36635424-ca326dce-19b4-11e8-97de-a11e2a7487fe.png)]</a> <a href="https://www.facebook.com/SoftCactus-Team-486732635057713/">![fb](https://user-images.githubusercontent.com/25589509/36635437-0ecee02a-19b5-11e8-9985-ab098e62fd23.png)</a>
+
+
 ## **License**
 
 MIT License
