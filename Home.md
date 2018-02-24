@@ -1,4 +1,5 @@
-# **WARCRAFT STORIES**
+## **Warcraft stories**
+
 ![wow_guldan](https://user-images.githubusercontent.com/25582045/36630255-bbaf0cb8-1963-11e8-915c-8040e84cc94b.jpg)
 <br></br>
 <br></br>
@@ -7,6 +8,7 @@ In this adventure, you have to take the rol of an emblematic character of Azerot
 <br></br>
 Warcraft Stories is a sort of mix beteween ARPG and Rogue-Like genres expected to be released early this summer. We want Warcraft Stories' development to be community-driven, so we encourage you to test every new release and send as feedback to improve the current version of the game. Let's make the Warcraft game we everyone dreamed once, together.
 <br></br>
+***
 
 ## **The team**
 
@@ -60,6 +62,7 @@ Feel free to send us any feedback or inquiries.
 
 <a href="https://www.youtube.com/channel/UCTguladN9y3OM1WT4KbRM5A">![yt](https://user-images.githubusercontent.com/25589509/36635329-1e69e716-19b3-11e8-953c-483f3b2ef103.png)]</a> <a href="https://twitter.com/SoftCactus_Team">![twitter](https://user-images.githubusercontent.com/25589509/36635403-6c754256-19b4-11e8-84d0-cc2d8477205c.png)]</a> <a href="https://www.instagram.com/softcactus_team/?hl=es">![insta](https://user-images.githubusercontent.com/25589509/36635424-ca326dce-19b4-11e8-97de-a11e2a7487fe.png)]</a> <a href="https://www.facebook.com/SoftCactus-Team-486732635057713/">![fb](https://user-images.githubusercontent.com/25589509/36635437-0ecee02a-19b5-11e8-9985-ab098e62fd23.png)</a>
 
+***
 
 ## **License**
 
