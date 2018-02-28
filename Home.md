@@ -1,4 +1,4 @@
-## **Warcraft stories**
+## **Warcraft: Heroes Beyond Times**
 
 ![wow_guldan](https://user-images.githubusercontent.com/25582045/36630255-bbaf0cb8-1963-11e8-915c-8040e84cc94b.jpg)
 <br></br>
